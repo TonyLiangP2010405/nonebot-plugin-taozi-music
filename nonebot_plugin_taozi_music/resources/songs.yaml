@@ -1,5 +1,5 @@
 # 小小桃子呦（B站 UID 6867955，直播间 22725947）真实唱歌视频歌单
-# 数据来源：bilibili 搜索 + bili-cli 视频元数据核验（最近扩充：2026-11-18）
+# 数据来源：bilibili 搜索 + bili-cli 视频元数据核验（最近扩充：2026-12-22）
 # 来源含唱歌切片、歌会合集及录播唱歌分P；多P视频用 part 指定实际页码
 - id: 1
   title: 耀斑（桃纸live）
@@ -637,3 +637,359 @@
   bv: BV1wcb163E9Y
   part: 3
   note: 切片UP主：鸭鸭的呆毛。2026-08-15 发布，分P 3「Посвящение」
+# ==== 2026-12-22 扩充（id 134-209）：近期新歌切、生日会/歌回分P及旧合集遗漏曲目 ====
+# 经 bili-cli 搜索与元数据核验，并逐一确认播放接口返回 DASH 音频流；详见 docs/song-library-2026-12-22.md
+- id: 134
+  title: 昔涟（桃纸12.16 live）
+  bv: BV1nnmDzmEix
+  part: 1
+  note: 切片UP主：鸭鸭的呆毛。2026-12-16 发布，分P 1「《昔涟》」
+- id: 135
+  title: 痒（桃纸12.16 live）
+  bv: BV1nnmDzmEix
+  part: 2
+  note: 切片UP主：鸭鸭的呆毛。2026-12-16 发布，分P 2「《痒》」
+- id: 136
+  title: 凤凰于飞（桃纸12.16 live）
+  bv: BV1nnmDzmEix
+  part: 3
+  note: 切片UP主：鸭鸭的呆毛。2026-12-16 发布，分P 3「《凤凰于飞》」
+- id: 137
+  title: 空港（桃纸12.16 live）
+  bv: BV1nnmDzmEix
+  part: 4
+  note: 切片UP主：鸭鸭的呆毛。2026-12-16 发布，分P 4「《空港》」
+- id: 138
+  title: 冻结（桃纸12.16 live）
+  bv: BV1nnmDzmEix
+  part: 5
+  note: 切片UP主：鸭鸭的呆毛。2026-12-16 发布，分P 5「《冻结》」
+- id: 139
+  title: 圣诞星（桃纸12.16 live）
+  bv: BV1nnmDzmEix
+  part: 6
+  note: 切片UP主：鸭鸭的呆毛。2026-12-16 发布，分P 6「圣诞星」
+- id: 140
+  title: 默（桃纸12.16 live）
+  bv: BV1nnmDzmEix
+  part: 7
+  note: 切片UP主：鸭鸭的呆毛。2026-12-16 发布，分P 7「默」
+- id: 141
+  title: 何者（桃纸12.02 live）
+  bv: BV1WxkvzhEJk
+  note: 切片UP主：鸭鸭的呆毛。2026-12-02 发布
+- id: 142
+  title: 烟火里的尘埃（桃纸10.26 live）
+  bv: BV1VGnd6NE1W
+  part: 1
+  note: 切片UP主：鸭鸭的呆毛。2026-10-26 发布，分P 1「桃纸《烟火里的尘埃》」
+- id: 143
+  title: 好想爱这个世界啊（桃纸10.26 live）
+  bv: BV1VGnd6NE1W
+  part: 4
+  note: 切片UP主：鸭鸭的呆毛。2026-10-26 发布，分P 4「好想爱这个世界啊」
+- id: 144
+  title: 向天再借五百年（桃纸10.15 live）
+  bv: BV1chJ16EEoc
+  note: 切片UP主：记录园长的芋头。2026-10-15 发布
+- id: 145
+  title: 笨小孩 + 爱情买卖（桃纸6.21 live）
+  bv: BV1EHj86tELk
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布
+- id: 146
+  title: 痴心绝对（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 2
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 2「痴心绝对」
+- id: 147
+  title: 手放开（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 3
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 3「《手放开》」
+- id: 148
+  title: 成都（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 4
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 4「《成都》」
+- id: 149
+  title: 当爱已成往事（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 5
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 5「《当爱已成往事》」
+- id: 150
+  title: 六月的雨（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 6
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 6「《六月的雨》」
+- id: 151
+  title: 逍遥叹（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 7
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 7「《逍遥叹》」
+- id: 152
+  title: 一吻天荒（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 8
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 8「《一吻天荒》」
+- id: 153
+  title: 简单爱（桃纸6.21 live 一）
+  bv: BV1EujW6GEmf
+  part: 9
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 9「《简单爱》」
+- id: 154
+  title: 简单爱（桃纸6.21 live 二）
+  bv: BV1EujW6GEmf
+  part: 10
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 10「《简单爱》2」
+- id: 155
+  title: 范特西（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 11
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 11「《范特西》」
+- id: 156
+  title: 我可以（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 12
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 12「《我可以》」
+- id: 157
+  title: 你听得到（桃纸6.21 live）
+  bv: BV1EujW6GEmf
+  part: 13
+  note: 切片UP主：鸭鸭的呆毛。2026-06-21 发布，分P 13「你听得到」
+- id: 158
+  title: 被窝演唱会串烧（桃纸7.12 live）
+  bv: BV1PxN36XEd4
+  note: 切片UP主：记录园长的芋头。2026-07-12 发布
+- id: 159
+  title: 耀斑（桃纸5.3生日会电音版）
+  bv: BV1b49fB7Eq8
+  part: 1
+  note: 切片UP主：寒洛茗。2026-05-03 发布，分P 1「桃纸生日会 耀斑（电音版）」
+- id: 160
+  title: 野火（桃纸5.3生日会电音版）
+  bv: BV1b49fB7Eq8
+  part: 2
+  note: 切片UP主：寒洛茗。2026-05-03 发布，分P 2「野火 电音版」
+- id: 161
+  title: Poker Face（桃纸5.3生日会）
+  bv: BV1b49fB7Eq8
+  part: 3
+  note: 切片UP主：寒洛茗。2026-05-03 发布，分P 3「poker face」
+- id: 162
+  title: 鲜花（桃纸5.3生日会）
+  bv: BV1b49fB7Eq8
+  part: 4
+  note: 切片UP主：寒洛茗。2026-05-03 发布，分P 4「鲜花」
+- id: 163
+  title: 太空曼波（桃纸4.20清唱）
+  bv: BV1ykoPBbEkY
+  note: 切片UP主：双刀纸袋布。2026-04-20 发布
+- id: 164
+  title: 最长的电影（桃纸4.18 live）
+  bv: BV1yGdLBREGS
+  note: 切片UP主：涼城zzz。2026-04-18 发布
+- id: 165
+  title: 泡沫（桃纸4.29 live）
+  bv: BV18u9DBoEYs
+  note: 切片UP主：寒洛茗。2026-04-29 发布
+- id: 166
+  title: 心愿便利贴（桃纸4.27 live）
+  bv: BV1BmoCBbETu
+  part: 1
+  note: 切片UP主：寒洛茗。2026-04-27 发布，分P 1「心愿便利贴」
+- id: 167
+  title: melody（桃纸4.27 live）
+  bv: BV1BmoCBbETu
+  part: 2
+  note: 切片UP主：寒洛茗。2026-04-27 发布，分P 2「melody」
+- id: 168
+  title: maps（桃纸4.27 live）
+  bv: BV1BmoCBbETu
+  part: 3
+  note: 切片UP主：寒洛茗。2026-04-27 发布，分P 3「maps」
+- id: 169
+  title: 绅士（桃纸4.27 live）
+  bv: BV1BmoCBbETu
+  part: 4
+  note: 切片UP主：寒洛茗。2026-04-27 发布，分P 4「绅士」
+- id: 170
+  title: Lydia（桃纸4.18 live）
+  bv: BV1k7dLBHEmE
+  note: 切片UP主：寒洛茗。2026-04-18 发布
+- id: 171
+  title: 断了的弦（桃纸4.6 live）
+  bv: BV1M9SZBKEbX
+  note: 切片UP主：寒洛茗。2026-04-06 发布
+- id: 172
+  title: 白日梦蓝（桃纸3.23 live）
+  bv: BV1eBQoB5EWL
+  part: 1
+  note: 切片UP主：寒洛茗。2026-03-23 发布，分P 1「小小桃纸 超绝摇滚！白日梦蓝  My Heart Will Go On」
+- id: 173
+  title: My Heart Will Go On（桃纸3.23 live）
+  bv: BV1eBQoB5EWL
+  part: 2
+  note: 切片UP主：寒洛茗。2026-03-23 发布，分P 2「My Heart Will Go On」
+- id: 174
+  title: 普通Disco（桃纸3.23 live）
+  bv: BV1eBQoB5EWL
+  part: 3
+  note: 切片UP主：寒洛茗。2026-03-23 发布，分P 3「普通 Disco」
+- id: 175
+  title: 她说（桃纸3.20 live）
+  bv: BV1BEApzJEWK
+  note: 切片UP主：寒洛茗。2026-03-20 发布
+- id: 176
+  title: 男孩别哭（桃纸3.12 live）
+  bv: BV1uRcrzDEhA
+  part: 3
+  note: 切片UP主：寒洛茗。2026-03-12 发布，分P 3「男孩别哭」
+- id: 177
+  title: 敕勒歌（桃纸12.10 live）
+  bv: BV1nfmtBYEcA
+  note: 切片UP主：寒洛茗。2025-12-10 发布
+- id: 178
+  title: 海阔天空（桃纸12.31 live）
+  bv: BV1SeigBiEuu
+  note: 切片UP主：嗤纸条。2025-12-31 发布
+- id: 179
+  title: 水手（桃纸12.19即兴 live）
+  bv: BV1CTBFBwEnE
+  note: 切片UP主：青之梦Dream。2025-12-19 发布
+- id: 180
+  title: 阿司匹林 + 给你呀 + 小跳蛙（桃纸12.18 live）
+  bv: BV1jCqQBvEUo
+  note: 切片UP主：嗤纸条。2025-12-18 发布
+- id: 181
+  title: 喜欢你（桃纸1.3 live）
+  bv: BV1nHiqB8EQA
+  note: 切片UP主：寒洛茗。2026-01-03 发布
+- id: 182
+  title: 学猫叫（桃纸1.3 live）
+  bv: BV12XiqBuEti
+  note: 切片UP主：寒洛茗。2026-01-03 发布
+- id: 183
+  title: 默（桃纸1.3 live）
+  bv: BV1WfiqBNEHM
+  note: 切片UP主：寒洛茗。2026-01-03 发布
+- id: 184
+  title: 天堂（桃纸1.9 live）
+  bv: BV1SbrNBAES8
+  note: 切片UP主：寒洛茗。2026-01-09 发布
+- id: 185
+  title: 套马杆（桃纸1.27 live）
+  bv: BV1Qy6uByEBF
+  part: 1
+  note: 切片UP主：寒洛茗。2026-01-27 发布，分P 1「桃纸庆祝千星比赛完美结束 小小桃献唱歌曲 套马杆 阳光彩虹小白马」
+- id: 186
+  title: 阳光彩虹小白马（桃纸1.27 live）
+  bv: BV1Qy6uByEBF
+  part: 2
+  note: 切片UP主：寒洛茗。2026-01-27 发布，分P 2「阳光彩虹小白马」
+- id: 187
+  title: 千纸鹤（桃纸2.15 live）
+  bv: BV1mAZxBbEUf
+  part: 1
+  note: 切片UP主：寒洛茗。2026-02-15 发布，分P 1「桃纸今天是真的塌房了 唱太好听了吧！桃纸四连唱 ！千纸鹤 chocolate ice 夜空中最亮的星 煎熬」
+- id: 188
+  title: chocolate ice（桃纸2.15 live）
+  bv: BV1mAZxBbEUf
+  part: 2
+  note: 切片UP主：寒洛茗。2026-02-15 发布，分P 2「chocolate ice」
+- id: 189
+  title: 夜空中最亮的星（桃纸2.15 live）
+  bv: BV1mAZxBbEUf
+  part: 3
+  note: 切片UP主：寒洛茗。2026-02-15 发布，分P 3「夜空中最亮的星」
+- id: 190
+  title: 好运来（桃纸2.17新春限定）
+  bv: BV18gZ3BtEfe
+  part: 1
+  note: 切片UP主：寒洛茗。2026-02-17 发布，分P 1「桃纸新春限定演唱 好运来！好日子！」
+- id: 191
+  title: 好日子（桃纸2.17新春限定）
+  bv: BV18gZ3BtEfe
+  part: 2
+  note: 切片UP主：寒洛茗。2026-02-17 发布，分P 2「好日子」
+- id: 192
+  title: 恭喜发财（桃纸2.17新春限定）
+  bv: BV18gZ3BtEfe
+  part: 3
+  note: 切片UP主：寒洛茗。2026-02-17 发布，分P 3「恭喜发财」
+- id: 193
+  title: 自由飞翔（桃纸2.17新春限定）
+  bv: BV18gZ3BtEfe
+  part: 4
+  note: 切片UP主：寒洛茗。2026-02-17 发布，分P 4「自由飞翔」
+- id: 194
+  title: 好汉歌（桃纸2.17新春限定）
+  bv: BV18gZ3BtEfe
+  part: 5
+  note: 切片UP主：寒洛茗。2026-02-17 发布，分P 5「好汉歌」
+- id: 195
+  title: 朝天门（桃纸2.8 live）
+  bv: BV1nzcwztEcS
+  note: 切片UP主：小羊五月。2026-02-08 发布
+- id: 196
+  title: 搁浅（桃纸独唱live）
+  bv: BV1hGkjBqEpc
+  note: 切片UP主：小羊五月。2026-01-20 发布
+- id: 197
+  title: 生命因你而火热 + 泸沽湖（桃纸1.17 live）
+  bv: BV1ovrQByEb6
+  note: 切片UP主：小羊五月。2026-01-17 发布
+- id: 198
+  title: 哈基米曼波（桃纸1.10 live）
+  bv: BV1AM6UBCE4X
+  note: 切片UP主：小羊五月。2026-01-10 发布
+- id: 199
+  title: 百年孤寂（桃纸1.10 live）
+  bv: BV1z76UBiEJY
+  note: 切片UP主：小羊五月。2026-01-10 发布
+- id: 200
+  title: 小猪佩奇拜年歌（桃纸1.10 live）
+  bv: BV1c56UBzEVM
+  note: 切片UP主：小羊五月。2026-01-10 发布
+- id: 201
+  title: 雨爱（桃纸1.13清唱）
+  bv: BV1GBriBtEB3
+  note: 切片UP主：妙语卧瓜。2026-01-13 发布
+- id: 202
+  title: 宝贝（桃纸11.28清唱）
+  bv: BV1KeS3BYELC
+  note: 切片UP主：双刀纸袋布。2025-11-28 发布
+- id: 203
+  title: 歌剧2（桃纸海豚音）
+  bv: BV1wcb163E9Y
+  part: 1
+  note: 切片UP主：鸭鸭的呆毛。2026-08-15 发布，分P 1「《歌剧 2》」
+- id: 204
+  title: 三天三夜（桃纸歌切）
+  bv: BV1NBh56aEMn
+  part: 1
+  note: 切片UP主：鸭鸭的呆毛。2026-08-25 发布，分P 1「三天三夜」
+- id: 205
+  title: Letting Go（桃纸歌切）
+  bv: BV1LdtU6TEgr
+  part: 1
+  note: 切片UP主：鸭鸭的呆毛。2026-09-02 发布，分P 1「《Letting Go》」
+- id: 206
+  title: 怒放的生命（桃纸歌切）
+  bv: BV1rTckzrE5H
+  part: 1
+  note: 切片UP主：鸭鸭的呆毛。2026-03-12 发布，分P 1「桃纸《怒放的生命》」
+- id: 207
+  title: 呼吸决定（桃纸歌切）
+  bv: BV1GitV6PEJY
+  part: 1
+  note: 切片UP主：鸭鸭的呆毛。2026-09-01 发布，分P 1「《呼吸决定》」
+- id: 208
+  title: 我的好妈妈（桃纸歌切）
+  bv: BV1GitV6PEJY
+  part: 2
+  note: 切片UP主：鸭鸭的呆毛。2026-09-01 发布，分P 2「《我的好妈妈》」
+- id: 209
+  title: 奇妙能力歌（桃纸歌切）
+  bv: BV1L4fcYnEqn
+  part: 3
+  note: 切片UP主：三绿一百盒。2025-04-02 发布，分P 3「奇妙能力歌」

@@ -59,7 +59,7 @@ taozi_music_send_time="21:00"
 
 ## 歌单
 
-当前内置 133 条曲目（含不同演唱版本与歌切合集）。2026-11-18 新增 91 条可单独点播的歌切，编号 43–133，包括《雨爱》《登神（GODS）》《红莲华》《发如雪》《山海》《水星记》等。详见[曲库更新记录](https://github.com/TonyLiangP2010405/nonebot-plugin-taozi-music/blob/v0.3.1/docs/song-library-2026-11-18.md)。
+当前内置 209 条曲目（含不同演唱版本与歌切合集）。2026-12-22 新增 76 条可单独点播的曲目，编号 134–209，包括《何者》《好想爱这个世界啊》《凤凰于飞》《向天再借五百年》《成都》《千纸鹤》《敕勒歌》《海阔天空》等；并补录了歌剧2、三天三夜、Letting Go、呼吸决定等旧合集遗漏分 P。详见[2026-12-22 曲库更新记录](https://github.com/TonyLiangP2010405/nonebot-plugin-taozi-music/blob/v0.3.2/docs/song-library-2026-12-22.md)。此前 2026-11-18 扩充的 91 条（编号 43–133）见[历史更新记录](https://github.com/TonyLiangP2010405/nonebot-plugin-taozi-music/blob/v0.3.1/docs/song-library-2026-11-18.md)。
 
 歌单在 `nonebot_plugin_taozi_music/resources/songs.yaml`，每条记录：
 
